@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="practica2_ito.poo:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/practica2_ito_poo_jar</output-path>
+    <root id="archive" name="practica2_ito.poo.jar">
+      <element id="module-output" name="practica2_ito.poo" />
+    </root>
+  </artifact>
+</component>
